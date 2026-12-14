@@ -1,0 +1,13 @@
+# On AZLHOST, open PowerShell as Administrator.
+# Configure the hypervisor to start automatically at boot.
+
+bcdedit /set hypervisorlaunchtype auto
+
+# Restart AZLHOST before continuing.
+
+# After the restart, open PowerShell as Administrator
+# and install Hyper-V and its management tools.
+
+Install-WindowsFeature -Name Hyper-V -IncludeManagementTools
+
+# Restart AZLHOST again to complete the installation.

@@ -27,7 +27,7 @@ To limit Azure storage requirements and the associated fixed costs, the lab uses
 
 ## Build It Step by Step Instead of Starting with a Finished Environment
 
-Jumpstart LocalBox already provides a largely automated Azure Local evaluation environment. This lab deliberately takes a different approach: The goal is not only to work with a completed cluster, but also to understand how it is built. It also uses a smaller host than the 32-vCPU sizes currently specified for LocalBox.
+Jumpstart [LocalBox](https://jumpstart.azure.com/azure_jumpstart_localbox) already provides a largely automated Azure Local evaluation environment. This lab deliberately takes a different approach: The goal is not only to work with a completed cluster, but also to understand how it is built. It also uses a smaller host than the 32-vCPU sizes currently specified for LocalBox.
 
 Screenshots and detailed explanations in the PDF guide walk through each step. Supporting PowerShell scripts handle repetitive, error-prone tasks without hiding their purpose. Small differences in networking, name resolution, and node preparation can cause validation or installation failures later. The guide is intended to avoid these pitfalls while explaining what matters. Performing and understanding the steps firsthand makes them easier to remember than a fully automated deployment.
 

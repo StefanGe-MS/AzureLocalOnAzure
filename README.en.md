@@ -5,7 +5,7 @@ A step-by-step guide to a hyperconverged, two-node cluster in connected mode –
 
 > **For labs, learning, and demos only:** The nested Azure Local environment described here is not supported by Microsoft. It is not suitable for production use or representative performance and availability testing. The Azure resources deployed for this lab incur charges.
 
-The complete [step-by-step PDF guide](Azure_Local_Schritt_fuer_Schritt_Anleitung_v2.pdf) and the supporting [PowerShell scripts](Scripts/) are included in this repository.
+The complete [step-by-step PDF guide](Azure_Local_Schritt_fuer_Schritt_Anleitung_v2.en.pdf) and the supporting [PowerShell scripts](Scripts/) are included in this repository.
 
 > **Both the complete PDF guide and the lab scripts are required to build the lab. This README alone is not sufficient. Clone the entire repository to `C:\AZL` on AZLHOST. This path is mandatory: Subsequent steps and scripts depend on it and will fail if a different location is used without making the corresponding changes.**
 

@@ -1,3 +1,5 @@
+[README in English](https://github.com/StefanGe-MS/AzureLocalOnAzure/blob/main/README.en.md)
+
 # Azure Local in Azure – selbst aufbauen und verstehen
 
 Schritt für Schritt zum hyperkonvergenten Zwei-Knoten-Cluster im Connected-Mode – mit Nested Virtualization und ohne eigene Lab-Hardware.

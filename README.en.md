@@ -33,4 +33,4 @@ Screenshots and detailed explanations in the PDF guide walk through each step. S
 
 ## Downloading the Guide and Scripts
 
-Once the outer Windows Server host, **AZLHOST**, has been deployed according to the PDF guide and is accessible, the guide and scripts are cloned directly onto that host into `C:\AZL`.
+Once the outer Windows Server host, **AZLHOST**, has been deployed according to the PDF guide and is accessible, the guide and scripts are cloned directly onto that host into `C:\AZL`. But that’s all covered in the guide ;-)

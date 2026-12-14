@@ -1,3 +1,4 @@
+[[German README]]
 # Azure Local in Azure – Build It and Understand It
 
 A step-by-step guide to a hyperconverged, two-node cluster in connected mode – using nested virtualization, with no dedicated lab hardware required.

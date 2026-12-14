@@ -26,7 +26,7 @@ Um den Speicherbedarf in Azure zu begrenzen (und damit die fixen Kosten), verwen
 
 ## Selbst aufbauen statt nur fertig übernehmen
 
-Mit Jumpstart LocalBox existiert bereits eine weitgehend automatisierte Azure-Local-Evaluierungsumgebung. Unser Ansatz setzt bewusst einen anderen Schwerpunkt: Man soll nicht nur mit dem fertigen Cluster arbeiten, sondern dessen Aufbau selbst nachvollziehen. Zudem verwenden wir einen kleineren Host als die derzeit für LocalBox vorgesehenen Größen mit 32 vCPUs.
+Mit Jumpstart [LocalBox](https://jumpstart.azure.com/azure_jumpstart_localbox) existiert bereits eine weitgehend automatisierte Azure-Local-Evaluierungsumgebung. Unser Ansatz setzt bewusst einen anderen Schwerpunkt: Man soll nicht nur mit dem fertigen Cluster arbeiten, sondern dessen Aufbau selbst nachvollziehen. Zudem verwenden wir einen kleineren Host als die derzeit für LocalBox vorgesehenen Größen mit 32 vCPUs.
 
 Screenshots und detaillierte Erläuterungen führen in der PDF-Anleitung durch die einzelnen Schritte. Ergänzende PowerShell-Skripte übernehmen wiederkehrende, fehleranfällige Aufgaben, ohne deren Zweck zu verbergen. Gerade bei Netzwerk, Namensauflösung und Knotenvorbereitung können kleine Abweichungen später zu Validierungs- oder Installationsfehlern führen. Die Anleitung soll solche Stolperstellen vermeiden und zugleich zeigen, worauf es ankommt. Denn selbst durchgeführte und verstandene Schritte bleiben besser im Gedächtnis als eine vollständig automatisierte Bereitstellung.
 
